@@ -1,0 +1,6 @@
+timestamp,customer_id,channel,message,agent_reply,product,order_value,customer_country,resolution_status
+2025-01-01,C101,email,My refund has not arrived yet,,Shoes,120,USA,open
+2025-01-02,C102,chat,The package arrived damaged,,Phone,800,India,open
+2025-01-03,C103,email,Payment failed multiple times,,Laptop,1200,Canada,resolved
+2025-01-04,C104,web,I cannot login to my account,,Watch,200,Germany,open
+2025-01-05,C105,chat,Shipping is delayed again,,Headphones,90,India,open
